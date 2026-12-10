@@ -518,7 +518,10 @@ jours sans menu du jour de toute façon, donc pas besoin de les y ajouter). Mess
 d'avertissement (6 attributs data-exception-notice) réutilisé avec une seule date — celle de FIN
 de la fermeture (2027-01-04) — puisque `initExceptionNotice()` affiche le message tant que
 `aujourd'hui <= cette date`, ce qui couvre aussi bien la période d'avant que les jours fermés
-eux-mêmes ; le texte précise la plage complète ("du 24 décembre au 4 janvier inclus"). Toutes ces
+eux-mêmes. Texte reformulé après retour d'Adrien : "du 24 décembre au 4 janvier inclus" se
+lisait comme une fermeture continue (y compris le 26-31 décembre, qui reste ouvert) — remplacé
+par "Fermé les 24 et 25 décembre, puis du 1er au 4 janvier — ouvert normalement du 26 au 31
+décembre" dans les 3 langues, plus explicite sur les deux périodes séparées. Toutes ces
 dates (fermetures_exceptionnelles, menu_du_jour_suspendu, et les 6 attributs
 data-exception-notice) sont à retirer/réinitialiser une fois le 4 janvier 2027 passé.
 
