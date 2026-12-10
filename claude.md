@@ -509,6 +509,19 @@ data-exception-notice="2026-11-29">` entièrement retirés du HTML (pas juste la
 l'attribut n'existe que lorsqu'une exception réelle est active, voir le tout premier ajout de ce
 mécanisme en septembre 2026).
 
+Fermeture annuelle fin d'année (décembre 2026) : fermé du 24 décembre au 4 janvier 2027 inclus
+(24, 25 décembre puis 1er, 2, 3, 4 janvier — pas de fermeture le 26-31 décembre). Mécanisme :
+fermetures_exceptionnelles porte les 6 dates (journée entière fermée chaque fois) ;
+menu_du_jour_suspendu porte seulement celles qui tombent un lundi/jeudi/vendredi (24 déc = jeudi,
+25 déc = vendredi, 1er jan = vendredi, 4 jan = lundi — 2 et 3 janvier sont un samedi/dimanche,
+jours sans menu du jour de toute façon, donc pas besoin de les y ajouter). Message
+d'avertissement (6 attributs data-exception-notice) réutilisé avec une seule date — celle de FIN
+de la fermeture (2027-01-04) — puisque `initExceptionNotice()` affiche le message tant que
+`aujourd'hui <= cette date`, ce qui couvre aussi bien la période d'avant que les jours fermés
+eux-mêmes ; le texte précise la plage complète ("du 24 décembre au 4 janvier inclus"). Toutes ces
+dates (fermetures_exceptionnelles, menu_du_jour_suspendu, et les 6 attributs
+data-exception-notice) sont à retirer/réinitialiser une fois le 4 janvier 2027 passé.
+
 
 Système trilingue FR / ES / EN — IMPLÉMENTÉ (juillet 2026)
 
