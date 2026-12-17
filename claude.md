@@ -525,6 +525,15 @@ décembre" dans les 3 langues, plus explicite sur les deux périodes séparées.
 dates (fermetures_exceptionnelles, menu_du_jour_suspendu, et les 6 attributs
 data-exception-notice) sont à retirer/réinitialiser une fois le 4 janvier 2027 passé.
 
+Quatrième occurrence (décembre 2026) : le dimanche 20 décembre 2026 est fermé le soir
+uniquement, ouvert normalement à midi — mécanisme "troisième cas" du dessus
+(horaires_exceptionnels: {"2026-12-20": [[11, 14]]}). Comme la fermeture des fêtes (24 déc-4
+jan) était déjà active au même moment, un second `<p data-exception-notice="2026-12-20">` a été
+ajouté avant celui des fêtes dans les 6 fichiers (index/reservation × FR/ES/EN) — les deux
+notices coexistent sans conflit, `initExceptionNotice()` traite chaque attribut
+data-exception-notice indépendamment. À retirer de horaires_exceptionnels une fois cette date
+passée (le 20 décembre, donc avant même la fermeture des fêtes).
+
 
 Système trilingue FR / ES / EN — IMPLÉMENTÉ (juillet 2026)
 
